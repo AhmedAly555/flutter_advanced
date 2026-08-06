@@ -3,6 +3,7 @@ import 'package:flutter_advanced/core/routing/routes.dart';
 
 import '../../Features/home/ui/screens/home_screen.dart';
 import '../../Features/onboarding/ui/screens/onboarding_screen.dart';
+import '../../Features/login/ui/screens/login_screen.dart';
 
 class AppRouter {
   Route generateRoute(RouteSettings settings) {
@@ -12,6 +13,8 @@ class AppRouter {
     switch (settings.name) {
       case Routes.onboardingScreen:
         return MaterialPageRoute(builder: (_) => const OnboardingScreen());
+      case Routes.loginScreen:
+        return MaterialPageRoute(builder: (_) => const LoginScreen());
       case Routes.homeScreen:
         return MaterialPageRoute(builder: (_) => const HomeScreen());
       default:
